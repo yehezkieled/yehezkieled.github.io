@@ -159,8 +159,9 @@ window.SITE = {
         id: "rumble-arena",
         name: "Rumble Arena",
         blurb:
-          "Fan recreation of Digimon Rumble Arena 1 & 2, plus Pokémon. " +
-          "Runs in the browser and on iPad, with a desktop build.",
+          "One-player arena fighter: pick a map, beat the CPU, go again. Six " +
+          "maps change mid-fight, and your fighter can evolve twice. Runs in " +
+          "the browser, on iPad and as a Windows desktop build.",
         tags: ["game", "javascript", "browser", "ipad", "desktop"],
         status: "in progress",
         repo: null,
@@ -170,8 +171,9 @@ window.SITE = {
         id: "broke-no-more",
         name: "broke-no-more",
         blurb:
-          "Personal finance app with an AI money coach. " +
-          "Never touches real money data.",
+          "Personal finance app with an AI money coach: your transactions in " +
+          "one place, plain-language screens, and a coach that answers from " +
+          "your own numbers.",
         tags: ["app", "typescript", "ai"],
         status: "in progress",
         repo: null,
@@ -181,8 +183,9 @@ window.SITE = {
         id: "pm-plugin",
         name: "pm-plugin",
         blurb:
-          "Claude Code plugin for markdown project management, " +
-          "with the ICM folder structure.",
+          "A small project board for Claude Code: one Markdown file per item, " +
+          "each done by its own worker session and checked by a separate " +
+          "validator.",
         tags: ["plugin", "claude code", "markdown"],
         status: "public",
         repo: "https://github.com/yehezkieled/pm-plugin",
@@ -192,10 +195,8 @@ window.SITE = {
         id: "hive",
         name: "hive",
         blurb:
-          "Open-source multi-agent AI orchestration platform: async Python " +
-          "orchestrator, 16k lines, PostgreSQL schema with 33 migrations + " +
-          "pgvector, Docker Compose, GitHub Actions with 880+ pytest cases, " +
-          "LLM token/cost tracking.",
+          "The front door of firstmate: a gateway that serves a private desk " +
+          "to read the backlog, talk to the first mate and decide.",
         tags: ["agents", "python", "postgresql"],
         status: "public",
         repo: "https://github.com/yehezkieled/hive",
@@ -204,7 +205,10 @@ window.SITE = {
       {
         id: "firstmate",
         name: "firstmate",
-        blurb: "Talk to one agent. Ship with a crew.",
+        blurb:
+          "Talk to one agent. Ship with a crew. A first mate runs coding " +
+          "agents in parallel and hands back finished work. Fork of " +
+          "kunchenguid/firstmate.",
         tags: ["agents", "shell"],
         status: "public",
         repo: "https://github.com/yehezkieled/firstmate",
@@ -223,12 +227,78 @@ window.SITE = {
         id: "network-tariffs",
         name: "network tariff tables",
         blurb:
-          "Every Australian electricity network tariff since 2017, " +
-          "reconciled against each distributor's published prices.",
+          "Network tariffs of all 14 Australian electricity distributors in " +
+          "one historical dataset, 2017 to 2026-27 (Ergon from 2020-21).",
         tags: ["data", "python", "energy"],
         status: "public",
         repo: "https://github.com/yehezkieled/standardise_network_tariff_tables",
         icon: "bars",
+      },
+      {
+        id: "retail-energy-plans",
+        name: "Retail energy plans",
+        blurb:
+          "Daily snapshots of retail electricity and gas plans in NSW, VIC, " +
+          "QLD, SA, ACT and TAS from the AER's free API, with price history.",
+        tags: ["data", "python", "energy"],
+        status: "in progress",
+        repo: null,
+        icon: "bolt",
+      },
+      {
+        id: "atlas",
+        name: "Atlas",
+        blurb:
+          "Touch-first music page for iPad: follow a song's chords in time, " +
+          "catch feedback and check a room's EQ from a clip.",
+        tags: ["music", "javascript", "ipad"],
+        status: "in progress",
+        repo: null,
+        icon: "eq",
+      },
+      {
+        id: "crowd-arena",
+        name: "Crowd Arena",
+        blurb:
+          "Browser game: every ball is a player, the floor is falling, last " +
+          "one standing wins. One seeded arena a day, the same for everyone.",
+        tags: ["game", "typescript", "browser"],
+        status: "in progress",
+        repo: null,
+        icon: "ball",
+      },
+      {
+        id: "umum",
+        name: "Umum",
+        blurb:
+          "Offline shop app for Windows: cashier, sales, products, stock, " +
+          "suppliers and customers, in Indonesian and English.",
+        tags: ["app", "pascal", "windows"],
+        status: "in progress",
+        repo: null,
+        icon: "shop",
+      },
+      {
+        id: "clip-desk",
+        name: "Clip Desk",
+        blurb:
+          "Turns a long episode into vertical clips of 30 to 60 seconds, with " +
+          "word-by-word captions and a crop that follows the face.",
+        tags: ["video", "python", "ai"],
+        status: "in progress",
+        repo: null,
+        icon: "film",
+      },
+      {
+        id: "clip-uploader",
+        name: "Clip Uploader",
+        blurb:
+          "Sends a finished short clip to YouTube Shorts, Instagram Reels and " +
+          "TikTok through each platform's official API.",
+        tags: ["video", "python", "api"],
+        status: "in progress",
+        repo: null,
+        icon: "send",
       },
     ],
   },
